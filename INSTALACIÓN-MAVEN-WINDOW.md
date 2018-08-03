@@ -13,7 +13,7 @@
 2. Dentro de la misma al final de todo contenido añadiremos ;%M2_HOME%\bin (No olvidar ;).
 
 # Comprobar que se ha realizado la instalación correctamente.
-1. En simbolo de sitema esjecutamos el comando mvn -v
+1. En simbolo de sitema esjecutamos el comando `mvn -v`
 
 
 
