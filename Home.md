@@ -22,7 +22,7 @@ Aunque es posible instalar la JRE (Java Ejecución Entorno) al tratarse de entor
 4. Configurar variable entorno PATH
 ( es una variable de entorno del sistema. Esta informa al mismo sobre la ruta de directorios esenciales para el funcionamiento. Añadiré al contenido de esta variable el lugar donde se encuentran los ficheros ejecutables de Java para su ejecución.
 - En variables del sistema, si esta no existiera creamos la variables PATH en caso contrario editaremos (Importante NO en variables de usuario).
-- Dentro de la misma al final de todo contenido añadiremos  `;%JAVA_HOME%\bin` (No olvidar **;**).
+- Dentro de la misma al final de todo contenido añadiremos  `%JAVA_HOME%\bin`.
 
 5.  Comprobar versión de Java instalada
 - En símbolo sistema escribir comando `java -version`
