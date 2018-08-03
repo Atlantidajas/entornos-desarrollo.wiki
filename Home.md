@@ -1,6 +1,6 @@
 # Entorno Windows.
 
-1. Instalación JDK y sus variables de entorno.`</br>`
+1. Instalación JDK y sus variables de entorno.
 [JDK en Windows](https://github.com/Atlantidajas/entornoJava/wiki/Intalaci%C3%B3n-Java-Windows-10-(JDK).)
 
 2. Instalación Maven y sus variables de entorno.
