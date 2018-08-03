@@ -10,10 +10,11 @@
 # Configurar variable entorno PATH.
  ( Es una variable de entorno del sistema. Esta informa al mismo sobre la ruta de directorios esenciales para el funcionamiento. Añadiré al contenido de esta variable el lugar donde se encuentran los ficheros ejecutables de MAVEN.
 1. En variables del sistema, si esta no existiera creamos la variables PATH en caso contrario editaremos (Importante NO en variables de usuario).
-2. Dentro de la misma al final de todo contenido añadiremos ;%M2_HOME%\bin (No olvidar ;).
+2. Dentro de la misma al final de todo contenido añadiremos `%M2_HOME%\bin`
 
 # Comprobar que se ha realizado la instalación correctamente.
-1. En simbolo de sitema esjecutamos el comando `mvn -v`
+1. Reiniciar Windons.
+2. En símbolo de sistema ejecutamos el comando `mvn -version`
 
 
 
