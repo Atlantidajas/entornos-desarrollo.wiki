@@ -1,1 +1,1 @@
-Jorge Herrán Lozal
+Autor: Jorge Herrán Lozal
