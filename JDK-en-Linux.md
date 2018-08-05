@@ -24,4 +24,6 @@ Variable entorno JAVA_HOME
 > `source /etc/environment`
 4. Comprobamos configuración variable.
 * `echo $JAVA_HOME`
+5. Configuración variable entorno PATH 
+* PENDIENTE DE SEGUIR ESTE TUTORIAL
 
