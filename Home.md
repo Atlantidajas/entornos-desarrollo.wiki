@@ -5,3 +5,9 @@
 
 2. Instalación Maven y sus variables de entorno.
 [Maven Windons](https://github.com/Atlantidajas/entornoJava/wiki/INSTALACI%C3%93N-MAVEN-WINDOW)
+
+
+# Entorno Windows.
+
+1. Instalación JDK y sus variables de entorno.
+
