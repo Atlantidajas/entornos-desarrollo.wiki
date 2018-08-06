@@ -1,2 +1,2 @@
 1. Antes de instalar Tomcat
-  * Instalar JDK
+  * [JDK y variables de entorno](https://github.com/Atlantidajas/entornoJava/wiki/JDK-en-Linux)
