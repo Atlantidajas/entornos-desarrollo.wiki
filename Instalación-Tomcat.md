@@ -27,7 +27,7 @@
 
 6. Creación archivo de servicio systemd
 >   * Para poder ejecutar Tomcat como un servicio, debemo configurar el archivo de servicio systemd. Tomcat necesita saber valor de la JAVA_Home, esta variable le dirá la ruta donde se cuentra instalado Java. Para saber la ubicación comando:
->     * `sudo update-java-alternatives -l`
->       Devuelve algo como esto:
->     `java-1.8.0-openjdk-amd64       1081       /usr/lib/jvm/java-1.8.0-openjdk-amd64`
+>      * `sudo update-java-alternatives -l`
+>      *  Devuelve algo como esto:
+>        *  `java-1.8.0-openjdk-amd64       1081       /usr/lib/jvm/java-1.8.0-openjdk-amd64`
 
