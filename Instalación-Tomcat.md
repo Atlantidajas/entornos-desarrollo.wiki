@@ -63,3 +63,14 @@
       > `[Install]`
       > `WantedBy=multi-user.target`
 
+  * Guardar cambios
+  * Recargar 
+    * `sudo systemctl daemon-reload`
+
+8. Ya podemos Iniciar Tomcat
+  * sudo systemctl start tomcat
+  * Comprobar estado del servicio:
+    * `sudo systemctl status tomcat`
+    
+
+
