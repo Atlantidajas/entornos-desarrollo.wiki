@@ -6,10 +6,11 @@
 2. Instalación Maven y sus variables de entorno.
 [Maven Windons](https://github.com/Atlantidajas/entornoJava/wiki/INSTALACI%C3%93N-MAVEN-WINDOW)
 
-3. Instalación Tomcat
+
 
 
 # Entorno Linux.
 
 1. Instalación JDK y sus variables de entorno.
+2. Instalación Tomcat
 
