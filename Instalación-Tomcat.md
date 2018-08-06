@@ -14,5 +14,13 @@
       * `sudo mkdir /opt/tomcat `
     * Extraigo el archivo descargado anterior para ubicarlo en el directorio que cree para alojarlo
       * `sudo tar xzvf apache-tomcat-8*tar.gz -C /opt/tomcat --strip-components=1`
+5. Configuración de permisos para el usuario Tomcat
+  * El usuario que hemos escogido necesita permisos adecuados para la instalción
+    * `cd /opt/tomcat`
+    * Le asigno a grupo tomcat los permisos
+      * `sudo chgrp -R tomcat /opt/tomcat`
+    * Otorgo al grupo Tomacat acceso de lectura al directorio conf y sus contenidos, y ejecute el acceso al directorio,
+      * sudo chmod -R g+r conf
+      * sudo chmod g+x conf
 
 
