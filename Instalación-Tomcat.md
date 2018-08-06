@@ -71,6 +71,9 @@
   * sudo systemctl start tomcat
   * Comprobar estado del servicio:
     * `sudo systemctl status tomcat`
+
+9. Ajustar cortafuegos y comprobación del servidor
+* PENDIENTE DE SEGUIR ESTE TUTORIAL
     
 
 
