@@ -10,6 +10,6 @@
 
 # Entorno Linux.
 
-1. Instalación JDK y sus variables de entorno.
+1. [JDK y variablesentorno JAVA_HOME PATH](https://github.com/Atlantidajas/entornoJava/wiki/JDK-y-variables-de-entorno-en-Linux)
 2. Instalación Tomcat
 
