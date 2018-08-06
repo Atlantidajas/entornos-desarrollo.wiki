@@ -3,7 +3,7 @@
 2. Crear un grupo tomcat
   * `sudo groupadd tomcat`
 3. Añadir usuario al grupo
-  * `usermod -a -G tomcat nombreUsuarioQueAñadimos` (Aquí añadiré el de mis sistema)
+  * `usermod -a -G tomcat nombreUsuarioQueAñadimos` (Aquí añadiré el de mi sistema)
 4. Instalación de Tomcat (Descargando la versión binaria y configurando paso a paso)
   * Buscar última versión de Tomcat 8 en web de descargas Tomcat. En sección distribuciones binarias, en la lista núcleo, copiar enlace tar.gz.
   * Ahora cambiar al directorio para archivos temporales, ya que procederemos con la descarga para luego extraerlo a su directorio final.
