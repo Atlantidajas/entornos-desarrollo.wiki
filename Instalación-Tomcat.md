@@ -14,13 +14,20 @@
       * `sudo mkdir /opt/tomcat `
     * Extraigo el archivo descargado anterior para ubicarlo en el directorio que cree para alojarlo
       * `sudo tar xzvf apache-tomcat-8*tar.gz -C /opt/tomcat --strip-components=1`
-5. Configuración de permisos para el usuario Tomcat
+5. Configuración de permisos para el usuario
   * El usuario que hemos escogido necesita permisos adecuados para la instalción
     * `cd /opt/tomcat`
     * Le asigno a grupo tomcat los permisos
       * `sudo chgrp -R tomcat /opt/tomcat`
     * Otorgo al grupo Tomacat acceso de lectura al directorio conf y sus contenidos, y ejecute el acceso al directorio,
-      * sudo chmod -R g+r conf
-      * sudo chmod g+x conf
+      * `sudo chmod -R g+r conf`
+      * `sudo chmod g+x conf`
+    * Combierto usuario Tomcat titular de los webapps, work, temp, y logsdirectorios
+      * sudo chown -R tomcat webapps/ work/ temp/ logs/
 
+6. Creación archivo de servicio systemd
+>   * Para poder ejecutar Tomcat como un servicio, debemo configurar el archivo de servicio systemd. Tomcat necesita saber valor de la JAVA_Home, esta variable le dirá la ruta donde se cuentra instalado Java. Para saber la ubicación comando:
+>     * `sudo update-java-alternatives -l`
+>       Devuelve algo como esto:
+>     `java-1.8.0-openjdk-amd64       1081       /usr/lib/jvm/java-1.8.0-openjdk-amd64`
 
