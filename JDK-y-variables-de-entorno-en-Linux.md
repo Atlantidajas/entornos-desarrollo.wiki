@@ -18,8 +18,8 @@ Variable entorno JAVA_HOME
 > * `sudo update-alternatives --config java`
 > * Copio ruta comando anterior
 * `sudo nano /etc/environment`
-* > En este archivo, agrega la siguiente línea (remplazando TU_RUTA por la ruta que has copiado y añadir al final de linea/jre):
-* > `JAVA_HOME="TU_RUTA/jre"`
+* > En este archivo, agrega la siguiente línea (remplazando TU_RUTA por la ruta que has copiado):
+* > `JAVA_HOME="TU_RUTA"`
 > * Ahora recarga este archivo
 > `source /etc/environment`
 4. Comprobamos configuración variable.
