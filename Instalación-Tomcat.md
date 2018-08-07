@@ -9,9 +9,10 @@
   * Ahora cambiar al directorio para archivos temporales, ya que procederemos con la descarga para luego extraerlo a su directorio final.
     * cd /tmp
     * sudo curl -O http://apache.mirrors.ionfish.org/tomcat/tomcat-8/v8.5.5/bin/apache-tomcat-8.5.5.tar.gz
-    * cd ..
+    * `cd ..`
     * Creo el directorio donde alojaré mi Tomcat
       * `sudo mkdir /opt/tomcat `
+      * `cd /tmp`
     * Extraigo el archivo descargado anterior para ubicarlo en el directorio que cree para alojarlo
       * `sudo tar xzvf apache-tomcat-8*tar.gz -C /opt/tomcat --strip-components=1`
 5. Configuración de permisos para el usuario
