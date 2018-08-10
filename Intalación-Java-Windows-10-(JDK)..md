@@ -1,10 +1,10 @@
-# Intalación Java Windows 10 (JDK).
+# Intalación Java (JDK).
 
-Java Development Kit (JDK) Softwere desarrollo Java.
+Java Development Kit (JDK) Softwere Desarrollo Java.
 Aunque es posible instalar la JRE (Java Ejecución Entorno) al tratarse de entorno desarrollo me decanto por el Kit JDK.
 
 ## 1. Descargar versión adecuada a sistema operativo desde página oficial Oracle.
-- Java SE Development Kit 8 Downloads
+- Java SE Development Kit 8 Downloads (Por ser Windows en este caso .exe)
 - Aceptamos términos
 - Java SE Development Kit 8 Downloads -> En este caso que me ocupa procedo con Windows 64 Bits -> jdk-8u181-windows-x64.exe
 
