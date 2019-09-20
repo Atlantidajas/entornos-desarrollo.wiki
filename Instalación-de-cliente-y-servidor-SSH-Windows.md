@@ -32,7 +32,9 @@
 10.Configuración del Firewall de Windows:
   > Para tener acceso a nuestro equipo a través de SSH  hay que configurar el Firewall.
  10-1. Abrimos una powershell **como administrador**:
-  `netsh advfirewall firewall add rule name="SSHD Port" dir=in action=allow protocol=TCP localport=númeroPuertoQueConfiguremos`
+  *  `netsh advfirewall firewall add rule name="SSHD Port" dir=in action=allow protocol=TCP localport=númeroPuertoQueConfiguremos`
+  * Borrar la regla del firewall que permitía el tráfico en el puerto 22. Para ello ejecutamos el siguiente comando en la powershell: `netsh advfirewall firewall delete rule name="SSHD Port"`
+
 
 11. Comprobar por el puerto que escucha SSH:
   * netstat -bano | more
