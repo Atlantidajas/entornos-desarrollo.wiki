@@ -10,6 +10,6 @@
 
 # Entorno Linux.
 
-1. [JDK y variables de entorno JAVA_HOME PATH](https://github.com/Atlantidajas/entornoJava/wiki/JDK-y-variables-de-entorno-en-Linux)
-2. [Instalación Tomcat Linux](https://github.com/Atlantidajas/entornoJava/wiki/Instalaci%C3%B3n-Tomcat)
-3. [Cliente y servidor SSH en Linux](https://github.com/Atlantidajas/entornoJava/wiki/Cliente-y-servidor-SSH-(Linux).)
+1. [JDK y variables de entorno JAVA_HOME PATH.](https://github.com/Atlantidajas/entornoJava/wiki/JDK-y-variables-de-entorno-en-Linux)
+2. [Instalación Tomcat Linux.](https://github.com/Atlantidajas/entornoJava/wiki/Instalaci%C3%B3n-Tomcat)
+3. [Cliente y servidor SSH en Linux.](https://github.com/Atlantidajas/entornoJava/wiki/Cliente-y-servidor-SSH-(Linux).)
