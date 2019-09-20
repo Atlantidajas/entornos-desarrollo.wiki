@@ -1,12 +1,7 @@
-**1. Activar modo desarrollador.**
+**1. Abrir PowerShell como administrador y ejecutar:**
 
-> Por interface de Windows:
- >  Settings>Update & Security > For Developers.
+  `Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Windows-Subsystem-Linux`
 
-**2. Habilitar Windows Subsystem for Linux.**
+**2. Descargar e instalar desde el Microsoft Store**
 
-> Por interface de Windows:
- >  Control Panel>Programs>urn Windows Features On or Off
-
-**3. Reiniciar tu computadora.**
-
+  Abra el Microsoft Store y elija su distribución de Linux favorita.
