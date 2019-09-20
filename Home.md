@@ -5,7 +5,7 @@
 2. Instalación Maven y sus variables de entorno.
 [Maven Windons](https://github.com/Atlantidajas/entornoJava/wiki/INSTALACI%C3%93N-MAVEN-WINDOW).
 3. [Activar terminal Linux en Windows 10.](https://github.com/Atlantidajas/entornos-desarrollo/wiki/Como-activar-la-terminal-de-Linux-en-Windows-10.)
-[Cliente y Servidor SSH para Windows](https://github.com/Atlantidajas/entornos-desarrollo/wiki/Instalaci%C3%B3n-de-cliente-y-servidor-SSH-Windows)
+4. [Cliente y Servidor SSH para Windows](https://github.com/Atlantidajas/entornos-desarrollo/wiki/Instalaci%C3%B3n-de-cliente-y-servidor-SSH-Windows)
 
 
 
